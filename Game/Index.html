@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Orbit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="hero">
+            <p class="eyebrow">Arcade Browser Game</p>
+            <h1>Neon Orbit</h1>
+            <p class="subtitle">
+                Pilot your orb through a meteor storm. Survive as long as you can,
+                collect energy sparks, and keep your shields alive.
+            </p>
+        </section>
+
+        <section class="game-panel">
+            <div class="hud">
+                <div class="stat-card">
+                    <span class="stat-label">Score</span>
+                    <strong id="score">0</strong>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Best</span>
+                    <strong id="best-score">0</strong>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Lives</span>
+                    <strong id="lives">3</strong>
+                </div>
+            </div>
+
+            <canvas id="gameCanvas" width="420" height="640" aria-label="Neon Orbit game area"></canvas>
+
+            <div class="controls">
+                <button id="startBtn" type="button">Start Game</button>
+                <button id="pauseBtn" type="button">Pause</button>
+            </div>
+
+            <div class="tips">
+                <p>Move: <kbd>Left</kbd> <kbd>Right</kbd> or <kbd>A</kbd> <kbd>D</kbd></p>
+                <p>Pause: <kbd>P</kbd></p>
+            </div>
+
+            <p id="statusMessage" class="status-message">
+                Press Start to launch your orb into the storm.
+            </p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
